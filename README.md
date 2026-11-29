@@ -1,7 +1,10 @@
-<h1>In progress with CV and BIO</h1>
+# I'm Harrold, a Cybersecurity Specialist 👋 
 
-Right now I am currently studying on THM and trying to do both RED & BLUE TEAM since I love cybersecurity. 
+### Pentesting | Threat Intelligence | Threat & Incident Response | SOC Analysis 
 
-<br>
+My Primary focus at the moment is studying on TryHackMe to complete the paths of both Blue Team and Red Team. 
+
+
+
 
 
