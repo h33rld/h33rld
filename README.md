@@ -19,7 +19,7 @@ More recently, I have focused on cybersecurity, driven by a passion for analysin
 
 I am **Open to remote or on-site opportunities** in Technical Support, Customer Operations SOC, and Penetration Testing. 
 
-<img href="https://1drv.ms/i/c/70ea31526e815dd9/IQAomf1QVVxHTbKpgxH08saBAeKYm8JwhT66QW0O4f1fPLM"></img>
+<img src="./img/Pre-Security.png" width="120">
 
 
 
